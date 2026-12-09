@@ -221,12 +221,15 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    setupModal({
-        modalId: "projectModal",
-        openers: ["salesProjectCard"],
-        closeButtonIds: ["closeProjectModal", "doneSalesModal"],
-        returnFocusId: "salesProjectCard"
-    });
+
+// HR EMPLOYEE ATTRITION PROJECT
+setupModal({
+    modalId: "hrProjectModal",
+    openers: ["hrProjectCard"],
+    closeButtonIds: ["closeHRModal", "doneHRModal"],
+    returnFocusId: "hrProjectCard"
+});
+
 
     setupModal({
         modalId: "rudraxProjectModal",
